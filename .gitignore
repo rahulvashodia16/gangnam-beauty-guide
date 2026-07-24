@@ -1,0 +1,7 @@
+INTERVIEW_ANSWERS.txt
+output/
+__pycache__/
+.pytest_cache/
+.venv/
+*.py[cod]
+.DS_Store
